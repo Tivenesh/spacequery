@@ -1,0 +1,16 @@
+gsplat==1.5.3
+sam2==1.1.0
+transformers==4.57.6
+open_clip_torch==3.3.0
+pycolmap==3.12.6
+opencv-python-headless==4.11.0.86
+numpy<2.3
+scipy
+plyfile==1.1.2
+gdown==5.2.0
+tqdm
+pillow
+imageio
+matplotlib
+sentencepiece
+protobuf

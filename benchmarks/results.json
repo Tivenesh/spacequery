@@ -1,0 +1,356 @@
+{
+ "ours": {
+  "siglip2": {
+   "ramen": {
+    "n_queries": 71,
+    "miou": 35.22512152551778,
+    "loc_acc": 49.29577464788733
+   },
+   "figurines": {
+    "n_queries": 56,
+    "miou": 39.85458995899114,
+    "loc_acc": 75.0
+   },
+   "teatime": {
+    "n_queries": 59,
+    "miou": 55.885009424538104,
+    "loc_acc": 88.13559322033898
+   },
+   "waldo_kitchen": {
+    "n_queries": 22,
+    "miou": 25.383045158857314,
+    "loc_acc": 45.45454545454545
+   }
+  },
+  "clip": {
+   "ramen": {
+    "n_queries": 71,
+    "miou": 22.562179923490934,
+    "loc_acc": 52.112676056338024
+   },
+   "figurines": {
+    "n_queries": 56,
+    "miou": 18.94874214056427,
+    "loc_acc": 69.64285714285714
+   },
+   "teatime": {
+    "n_queries": 59,
+    "miou": 41.012358450673304,
+    "loc_acc": 83.05084745762711
+   },
+   "waldo_kitchen": {
+    "n_queries": 22,
+    "miou": 21.906108546680255,
+    "loc_acc": 63.63636363636363
+   }
+  },
+  "siglip2_ctx": {
+   "ramen": {
+    "n_queries": 71,
+    "miou": 23.881978752472428,
+    "loc_acc": 61.97183098591549
+   },
+   "figurines": {
+    "n_queries": 56,
+    "miou": 39.89201583753814,
+    "loc_acc": 80.35714285714286
+   },
+   "teatime": {
+    "n_queries": 59,
+    "miou": 42.400400845060396,
+    "loc_acc": 76.27118644067797
+   },
+   "waldo_kitchen": {
+    "n_queries": 22,
+    "miou": 24.44254303483138,
+    "loc_acc": 40.909090909090914
+   }
+  },
+  "clip_ctx": {
+   "ramen": {
+    "n_queries": 71,
+    "miou": 12.162816464087946,
+    "loc_acc": 56.33802816901409
+   },
+   "figurines": {
+    "n_queries": 56,
+    "miou": 18.05648645434847,
+    "loc_acc": 71.42857142857143
+   },
+   "teatime": {
+    "n_queries": 59,
+    "miou": 30.934054860589487,
+    "loc_acc": 86.4406779661017
+   },
+   "waldo_kitchen": {
+    "n_queries": 22,
+    "miou": 18.900610642904166,
+    "loc_acc": 63.63636363636363
+   }
+  }
+ },
+ "published": {
+  "LERF [Kerr et al. 2023], as quoted in LangSplat T1/T2": {
+   "loc": {
+    "ramen": 62.0,
+    "figurines": 75.0,
+    "teatime": 84.8,
+    "waldo_kitchen": 72.7,
+    "overall": 73.6
+   },
+   "iou": {
+    "ramen": 28.2,
+    "figurines": 38.6,
+    "teatime": 45.0,
+    "waldo_kitchen": 37.9,
+    "overall": 37.4
+   }
+  },
+  "LangSplat [Qin et al. 2024] T1/T2": {
+   "loc": {
+    "ramen": 73.2,
+    "figurines": 80.4,
+    "teatime": 88.1,
+    "waldo_kitchen": 95.5,
+    "overall": 84.3
+   },
+   "iou": {
+    "ramen": 51.2,
+    "figurines": 44.7,
+    "teatime": 65.1,
+    "waldo_kitchen": 44.5,
+    "overall": 51.4
+   }
+  }
+ },
+ "report": {
+  "ramen": {
+   "splat": {
+    "wall_s": 665.5,
+    "peak_vram_alloc_mib": 926,
+    "peak_vram_reserved_mib": 1344
+   },
+   "masks": {
+    "wall_s": 161.8,
+    "peak_vram_alloc_mib": 2101,
+    "peak_vram_reserved_mib": 6724
+   },
+   "lift": {
+    "wall_s": 4.2,
+    "peak_vram_alloc_mib": 1524,
+    "peak_vram_reserved_mib": 2366
+   },
+   "embed_siglip2": {
+    "wall_s": 10.8,
+    "peak_vram_alloc_mib": 758,
+    "peak_vram_reserved_mib": 788
+   },
+   "embed_clip": {
+    "wall_s": 10.2,
+    "peak_vram_alloc_mib": 369,
+    "peak_vram_reserved_mib": 792
+   },
+   "bench_siglip2": {
+    "wall_s": 7.5,
+    "peak_vram_alloc_mib": 1012,
+    "peak_vram_reserved_mib": 1112
+   },
+   "bench_clip": {
+    "wall_s": 7.9,
+    "peak_vram_alloc_mib": 622,
+    "peak_vram_reserved_mib": 1116
+   },
+   "embed_siglip2_ctx": {
+    "wall_s": 26.0,
+    "peak_vram_alloc_mib": 796,
+    "peak_vram_reserved_mib": 836
+   },
+   "embed_clip_ctx": {
+    "wall_s": 29.5,
+    "peak_vram_alloc_mib": 404,
+    "peak_vram_reserved_mib": 842
+   },
+   "bench_siglip2_ctx": {
+    "wall_s": 9.2,
+    "peak_vram_alloc_mib": 1012,
+    "peak_vram_reserved_mib": 1112
+   },
+   "bench_clip_ctx": {
+    "wall_s": 16.7,
+    "peak_vram_alloc_mib": 622,
+    "peak_vram_reserved_mib": 1116
+   }
+  },
+  "figurines": {
+   "splat": {
+    "wall_s": 664.4,
+    "peak_vram_alloc_mib": 700,
+    "peak_vram_reserved_mib": 1142
+   },
+   "masks": {
+    "wall_s": 239.1,
+    "peak_vram_alloc_mib": 2081,
+    "peak_vram_reserved_mib": 4946
+   },
+   "lift": {
+    "wall_s": 8.2,
+    "peak_vram_alloc_mib": 1459,
+    "peak_vram_reserved_mib": 2820
+   },
+   "embed_siglip2": {
+    "wall_s": 25.7,
+    "peak_vram_alloc_mib": 758,
+    "peak_vram_reserved_mib": 788
+   },
+   "embed_clip": {
+    "wall_s": 24.7,
+    "peak_vram_alloc_mib": 369,
+    "peak_vram_reserved_mib": 792
+   },
+   "bench_siglip2": {
+    "wall_s": 6.4,
+    "peak_vram_alloc_mib": 976,
+    "peak_vram_reserved_mib": 1036
+   },
+   "bench_clip": {
+    "wall_s": 5.7,
+    "peak_vram_alloc_mib": 587,
+    "peak_vram_reserved_mib": 1046
+   },
+   "embed_siglip2_ctx": {
+    "wall_s": 30.0,
+    "peak_vram_alloc_mib": 874,
+    "peak_vram_reserved_mib": 930
+   },
+   "embed_clip_ctx": {
+    "wall_s": 50.6,
+    "peak_vram_alloc_mib": 479,
+    "peak_vram_reserved_mib": 932
+   },
+   "bench_siglip2_ctx": {
+    "wall_s": 8.4,
+    "peak_vram_alloc_mib": 976,
+    "peak_vram_reserved_mib": 1036
+   },
+   "bench_clip_ctx": {
+    "wall_s": 6.6,
+    "peak_vram_alloc_mib": 587,
+    "peak_vram_reserved_mib": 1046
+   }
+  },
+  "teatime": {
+   "splat": {
+    "wall_s": 747.1,
+    "peak_vram_alloc_mib": 1949,
+    "peak_vram_reserved_mib": 2904
+   },
+   "masks": {
+    "wall_s": 237.3,
+    "peak_vram_alloc_mib": 2155,
+    "peak_vram_reserved_mib": 6498
+   },
+   "lift": {
+    "wall_s": 6.4,
+    "peak_vram_alloc_mib": 2766,
+    "peak_vram_reserved_mib": 4160
+   },
+   "embed_siglip2": {
+    "wall_s": 13.9,
+    "peak_vram_alloc_mib": 758,
+    "peak_vram_reserved_mib": 788
+   },
+   "embed_clip": {
+    "wall_s": 12.5,
+    "peak_vram_alloc_mib": 369,
+    "peak_vram_reserved_mib": 792
+   },
+   "bench_siglip2": {
+    "wall_s": 6.1,
+    "peak_vram_alloc_mib": 1243,
+    "peak_vram_reserved_mib": 1324
+   },
+   "bench_clip": {
+    "wall_s": 6.1,
+    "peak_vram_alloc_mib": 846,
+    "peak_vram_reserved_mib": 1328
+   },
+   "embed_siglip2_ctx": {
+    "wall_s": 17.5,
+    "peak_vram_alloc_mib": 866,
+    "peak_vram_reserved_mib": 926
+   },
+   "embed_clip_ctx": {
+    "wall_s": 26.7,
+    "peak_vram_alloc_mib": 473,
+    "peak_vram_reserved_mib": 930
+   },
+   "bench_siglip2_ctx": {
+    "wall_s": 8.5,
+    "peak_vram_alloc_mib": 1243,
+    "peak_vram_reserved_mib": 1324
+   },
+   "bench_clip_ctx": {
+    "wall_s": 7.0,
+    "peak_vram_alloc_mib": 846,
+    "peak_vram_reserved_mib": 1328
+   }
+  },
+  "waldo_kitchen": {
+   "splat": {
+    "wall_s": 858.0,
+    "peak_vram_alloc_mib": 1982,
+    "peak_vram_reserved_mib": 2972
+   },
+   "masks": {
+    "wall_s": 254.3,
+    "peak_vram_alloc_mib": 2073,
+    "peak_vram_reserved_mib": 4796
+   },
+   "lift": {
+    "wall_s": 9.3,
+    "peak_vram_alloc_mib": 2823,
+    "peak_vram_reserved_mib": 3432
+   },
+   "embed_siglip2": {
+    "wall_s": 31.2,
+    "peak_vram_alloc_mib": 758,
+    "peak_vram_reserved_mib": 788
+   },
+   "embed_clip": {
+    "wall_s": 26.2,
+    "peak_vram_alloc_mib": 369,
+    "peak_vram_reserved_mib": 792
+   },
+   "bench_siglip2": {
+    "wall_s": 10.3,
+    "peak_vram_alloc_mib": 1170,
+    "peak_vram_reserved_mib": 1218
+   },
+   "bench_clip": {
+    "wall_s": 3.8,
+    "peak_vram_alloc_mib": 776,
+    "peak_vram_reserved_mib": 1226
+   },
+   "embed_siglip2_ctx": {
+    "wall_s": 27.9,
+    "peak_vram_alloc_mib": 871,
+    "peak_vram_reserved_mib": 932
+   },
+   "embed_clip_ctx": {
+    "wall_s": 43.1,
+    "peak_vram_alloc_mib": 477,
+    "peak_vram_reserved_mib": 934
+   },
+   "bench_siglip2_ctx": {
+    "wall_s": 6.1,
+    "peak_vram_alloc_mib": 1170,
+    "peak_vram_reserved_mib": 1218
+   },
+   "bench_clip_ctx": {
+    "wall_s": 3.5,
+    "peak_vram_alloc_mib": 776,
+    "peak_vram_reserved_mib": 1226
+   }
+  }
+ }
+}

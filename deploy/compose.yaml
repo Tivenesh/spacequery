@@ -1,0 +1,65 @@
+# docker compose -f deploy/compose.yaml up -d db jaeger          (dev: api/worker/web run on the host)
+# docker compose -f deploy/compose.yaml --profile full up -d --build   (everything; worker in fake mode unless SQ_WORKER_MODE=real)
+name: spacequery
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment: {POSTGRES_USER: sq, POSTGRES_PASSWORD: sq, POSTGRES_DB: sq}
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    mem_limit: 256m
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=50"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U sq -d sq"], interval: 3s, timeout: 3s, retries: 20}
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0
+    environment: {COLLECTOR_OTLP_ENABLED: "true"}
+    ports: ["127.0.0.1:16686:16686", "127.0.0.1:4318:4318"]
+    mem_limit: 256m
+
+  api:
+    profiles: [full]
+    build: {context: .., dockerfile: api/Dockerfile}
+    environment:
+      SQ_DATABASE_URL: postgresql://sq:sq@db:5432/sq
+      SQ_STORAGE: /storage
+      SQ_TEXT_MODEL_DIR: /storage/models/siglip2-base-patch16-224
+      SQ_WEB_ORIGINS: http://localhost:3100,http://127.0.0.1:3100
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+      OTEL_SERVICE_NAME: sq-api
+      OLLAMA_URL: http://host.docker.internal:11434      # Ask panel: Ollama runs on the host/GPU; the API cannot `docker start` it from inside a container
+      SQ_OLLAMA_CONTAINER: ""
+    volumes: ["../storage:/storage"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["127.0.0.1:8100:8100"]
+    mem_limit: 1536m
+    depends_on: {db: {condition: service_healthy}}
+
+  worker:
+    profiles: [full]
+    build: {context: .., dockerfile: worker/Dockerfile}
+    # Real mode: SQ_WORKER_MODE=real (GPU block below; Docker Desktop GPU / nvidia-container-toolkit). Fake mode ignores the GPU.
+    environment:
+      SQ_DATABASE_URL: postgresql://sq:sq@db:5432/sq
+      SQ_STORAGE: /storage
+      SQ_WORKER_MODE: ${SQ_WORKER_MODE:-fake}
+      SQ_FAKE_SOURCE: /fake_source
+      SQ_PIPELINE_DIR: /app/pipeline
+      SQ_WORK: /work
+      HF_HOME: /work/.cache/hf
+      TORCH_EXTENSIONS_DIR: /work/.cache/torch_extensions
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+      OTEL_SERVICE_NAME: sq-worker
+    volumes:
+      - ../storage:/storage
+      - ../storage/scenes:/work/data           # phase-1 code reads/writes /work/data/<scene_id>
+      - ../.cache:/work/.cache
+      - ../pipeline:/app/pipeline:ro
+      - ../data/teatime:/fake_source:ro
+    mem_limit: ${SQ_WORKER_MEM:-3g}          # Docker Desktop VM here has 3.8 GB: db 256m + jaeger 256m + worker 3g
+    shm_size: 1g
+    deploy: {resources: {reservations: {devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]}}}
+    depends_on: {db: {condition: service_healthy}}
+
+volumes:
+  pgdata:

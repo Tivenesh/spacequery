@@ -1,0 +1,560 @@
+[
+ {
+  "id": "t01",
+  "scene": "teatime",
+  "type": "existence",
+  "question": "Is there an apple in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "apple"
+  ],
+  "evidence": "red apple beside the tea glass in the contact sheet; GT label 'apple' in frames 2,43,107,129,140"
+ },
+ {
+  "id": "t02",
+  "scene": "teatime",
+  "type": "existence",
+  "question": "Is there a sheep in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "sheep"
+  ],
+  "evidence": "white stuffed sheep wearing a DALL-E tag in many frames; GT label 'sheep'"
+ },
+ {
+  "id": "t03",
+  "scene": "teatime",
+  "type": "absent",
+  "question": "Is there a banana in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "no banana in any of 30 sampled frames or the 6 GT frames (viewed)"
+ },
+ {
+  "id": "t04",
+  "scene": "teatime",
+  "type": "absent",
+  "question": "Is there a laptop on the table?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "table holds plate, cookies, bag, mug, glass, apple, napkin only (viewed 30 frames)"
+ },
+ {
+  "id": "t05",
+  "scene": "teatime",
+  "type": "count",
+  "question": "How many stuffed animals are in the scene?",
+  "answer_kind": "count",
+  "expected": 2,
+  "must_mention": [],
+  "cite_categories": [
+   "sheep",
+   "stuffed bear"
+  ],
+  "evidence": "exactly a sheep and a bear in all 30 sampled frames; GT labels 'sheep','stuffed bear'"
+ },
+ {
+  "id": "t06",
+  "scene": "teatime",
+  "type": "count",
+  "question": "How many drinks (mugs or glasses with liquid in them) are on the table?",
+  "answer_kind": "count",
+  "expected": 2,
+  "must_mention": [],
+  "cite_categories": [
+   "coffee mug",
+   "tea in a glass"
+  ],
+  "evidence": "white mug of coffee + glass of tea; viewed 30 frames"
+ },
+ {
+  "id": "t07",
+  "scene": "teatime",
+  "type": "spatial",
+  "question": "Are the cookies on the plate?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "three cookies",
+   "plate"
+  ],
+  "evidence": "cookies lie on the white plate in frames 2,43,107,140 (GT 'three cookies' inside 'plate')"
+ },
+ {
+  "id": "t08",
+  "scene": "teatime",
+  "type": "spatial",
+  "question": "Is the apple closer to the glass of tea than to the paper napkin?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "apple",
+   "tea in a glass",
+   "paper napkin"
+  ],
+  "evidence": "apple touches the tea glass; napkin is on the far side of the table (frames 2,107,129)"
+ },
+ {
+  "id": "t09",
+  "scene": "teatime",
+  "type": "multihop",
+  "question": "What is the object right next to the apple?",
+  "answer_kind": "open",
+  "expected": null,
+  "must_mention": [
+   [
+    "tea",
+    "glass"
+   ]
+  ],
+  "cite_categories": [
+   "apple",
+   "tea in a glass"
+  ],
+  "evidence": "tea glass touches the apple in frames 2,107,129 (GT 'tea in a glass' next to 'apple')"
+ },
+ {
+  "id": "t10",
+  "scene": "teatime",
+  "type": "spatial",
+  "question": "As seen in the reference photo (frame_00001), is the sheep to the left of the stuffed bear?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "sheep",
+   "stuffed bear"
+  ],
+  "evidence": "frame_00001: sheep at far left, bear at right (viewed)"
+ },
+ {
+  "id": "r01",
+  "scene": "ramen",
+  "type": "existence",
+  "question": "Is there a glass of water on the table?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "glass of water"
+  ],
+  "evidence": "tall water glass at the table edge in many frames; GT 'glass of water' frames 81,128"
+ },
+ {
+  "id": "r02",
+  "scene": "ramen",
+  "type": "existence",
+  "question": "Is there a spoon in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "spoon"
+  ],
+  "evidence": "black spoon under the bowl, GT 'spoon' frames 81,128"
+ },
+ {
+  "id": "r03",
+  "scene": "ramen",
+  "type": "absent",
+  "question": "Is there a pizza on the table?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "none in 30 sampled frames (viewed)"
+ },
+ {
+  "id": "r04",
+  "scene": "ramen",
+  "type": "absent",
+  "question": "Is there a birthday cake in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "none in 30 sampled frames (viewed)"
+ },
+ {
+  "id": "r05",
+  "scene": "ramen",
+  "type": "count",
+  "question": "How many pairs of chopsticks are on the table?",
+  "answer_kind": "count",
+  "expected": 1,
+  "must_mention": [],
+  "cite_categories": [
+   "chopsticks"
+  ],
+  "evidence": "one pair, always beside the napkin; GT 'chopsticks' is one shape per frame"
+ },
+ {
+  "id": "r06",
+  "scene": "ramen",
+  "type": "count",
+  "question": "How many glasses of water are on the table?",
+  "answer_kind": "count",
+  "expected": 1,
+  "must_mention": [],
+  "cite_categories": [
+   "glass of water"
+  ],
+  "evidence": "one tall glass; GT 'glass of water' one shape per frame"
+ },
+ {
+  "id": "r07",
+  "scene": "ramen",
+  "type": "spatial",
+  "question": "Is the yellow bowl on the metal plate?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "bowl",
+   "plate"
+  ],
+  "evidence": "yellow bowl rests on the steel plate in frames 6,24,65,81,128 (GT 'bowl' over 'plate')"
+ },
+ {
+  "id": "r08",
+  "scene": "ramen",
+  "type": "spatial",
+  "question": "As seen in the reference photo (frame_00001), is the sake cup to the left of the chopsticks?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "sake cup",
+   "chopsticks"
+  ],
+  "evidence": "frame_00001: small dark cup at x~840, chopsticks at x~900 (viewed)"
+ },
+ {
+  "id": "r09",
+  "scene": "ramen",
+  "type": "multihop",
+  "question": "What are the chopsticks resting on?",
+  "answer_kind": "open",
+  "expected": null,
+  "must_mention": [
+   [
+    "napkin",
+    "paper"
+   ]
+  ],
+  "cite_categories": [
+   "chopsticks",
+   "napkin"
+  ],
+  "evidence": "chopsticks lie on a folded white paper napkin (frame_00001, GT 'napkin' next to 'chopsticks' in frames 6,65,81)"
+ },
+ {
+  "id": "f01",
+  "scene": "figurines",
+  "type": "existence",
+  "question": "Is there a toy elephant in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "toy elephant"
+  ],
+  "evidence": "blue toy elephant in many frames; GT 'toy elephant'"
+ },
+ {
+  "id": "f02",
+  "scene": "figurines",
+  "type": "existence",
+  "question": "Is there a Rubik's cube?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "rubics cube"
+  ],
+  "evidence": "cube with a duck on top; GT 'rubics cube'"
+ },
+ {
+  "id": "f03",
+  "scene": "figurines",
+  "type": "absent",
+  "question": "Is there a toy dinosaur in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "none in 30 sampled frames (viewed)"
+ },
+ {
+  "id": "f04",
+  "scene": "figurines",
+  "type": "absent",
+  "question": "Is there a blue rubber duck?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "both ducks are yellow (GT 'rubber duck with buoy', 'rubber duck with hat'); the blue toy is an elephant (near-miss negative)"
+ },
+ {
+  "id": "f05",
+  "scene": "figurines",
+  "type": "absent",
+  "question": "Is there a guitar in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "none in 30 sampled frames (viewed)"
+ },
+ {
+  "id": "f06",
+  "scene": "figurines",
+  "type": "count",
+  "question": "How many rubber ducks are there?",
+  "answer_kind": "count",
+  "expected": 2,
+  "must_mention": [],
+  "cite_categories": [
+   "rubber duck with buoy",
+   "rubber duck with hat"
+  ],
+  "evidence": "big duck with pink ring + small duck with pirate hat on the cube; GT has exactly these 2 duck labels"
+ },
+ {
+  "id": "f07",
+  "scene": "figurines",
+  "type": "count",
+  "question": "How many apples are there?",
+  "answer_kind": "count",
+  "expected": 2,
+  "must_mention": [],
+  "cite_categories": [
+   "red apple",
+   "green apple"
+  ],
+  "evidence": "red apple (plush) + green apple; GT labels 'red apple','green apple'"
+ },
+ {
+  "id": "f08",
+  "scene": "figurines",
+  "type": "count",
+  "question": "How many pumpkins are there?",
+  "answer_kind": "count",
+  "expected": 1,
+  "must_mention": [],
+  "cite_categories": [
+   "pumpkin"
+  ],
+  "evidence": "one patterned pumpkin cushion; GT 'pumpkin'"
+ },
+ {
+  "id": "f09",
+  "scene": "figurines",
+  "type": "spatial",
+  "question": "Is the rubber duck with the pirate hat on top of the Rubik's cube?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "rubber duck with hat",
+   "rubics cube"
+  ],
+  "evidence": "duck sits on the cube in frames 105,152,195"
+ },
+ {
+  "id": "f10",
+  "scene": "figurines",
+  "type": "spatial",
+  "question": "Is the pink ice cream closer to the red toy chair than to the big rubber duck with the pink ring?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "pink ice cream",
+   "red toy chair",
+   "rubber duck with buoy"
+  ],
+  "evidence": "frame 41/195: ice cream near the red chair, duck at the opposite end of the table"
+ },
+ {
+  "id": "f11",
+  "scene": "figurines",
+  "type": "spatial",
+  "question": "As seen in the reference photo (frame_00001), is the big rubber duck to the left of the blue toy elephant?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "rubber duck with buoy",
+   "toy elephant"
+  ],
+  "evidence": "frame_00001: big duck at far left, elephant right of it (viewed)"
+ },
+ {
+  "id": "f12",
+  "scene": "figurines",
+  "type": "multihop",
+  "question": "What is the red apple next to?",
+  "answer_kind": "open",
+  "expected": null,
+  "must_mention": [
+   [
+    "handle",
+    "chair",
+    "pumpkin"
+   ]
+  ],
+  "cite_categories": [
+   "red apple",
+   "tesla door handle",
+   "green toy chair",
+   "red toy chair",
+   "pumpkin"
+  ],
+  "evidence": "red apple touches the door handle and sits beside the green chair/pumpkin (frames 41,105)"
+ },
+ {
+  "id": "w01",
+  "scene": "waldo_kitchen",
+  "type": "existence",
+  "question": "Is there a refrigerator in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "refrigerator"
+  ],
+  "evidence": "white fridge with magnets; GT 'refrigerator'"
+ },
+ {
+  "id": "w02",
+  "scene": "waldo_kitchen",
+  "type": "existence",
+  "question": "Is there a toaster?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "toaster"
+  ],
+  "evidence": "toaster on the yellow counter; GT 'toaster'"
+ },
+ {
+  "id": "w03",
+  "scene": "waldo_kitchen",
+  "type": "existence",
+  "question": "Is there a sink?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "sink"
+  ],
+  "evidence": "double sink full of dishes; GT 'sink'"
+ },
+ {
+  "id": "w04",
+  "scene": "waldo_kitchen",
+  "type": "existence",
+  "question": "Are there knives in the scene?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "knife"
+  ],
+  "evidence": "magnetic knife strip; GT 'knife' frames 53,89,154"
+ },
+ {
+  "id": "w05",
+  "scene": "waldo_kitchen",
+  "type": "absent",
+  "question": "Is there a bathtub in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "kitchen only (viewed 30 frames)"
+ },
+ {
+  "id": "w06",
+  "scene": "waldo_kitchen",
+  "type": "absent",
+  "question": "Is there a bicycle in the scene?",
+  "answer_kind": "yesno",
+  "expected": "no",
+  "must_mention": [],
+  "cite_categories": [],
+  "evidence": "none in 30 sampled frames (viewed)"
+ },
+ {
+  "id": "w07",
+  "scene": "waldo_kitchen",
+  "type": "count",
+  "question": "How many refrigerators are in the scene?",
+  "answer_kind": "count",
+  "expected": 1,
+  "must_mention": [],
+  "cite_categories": [
+   "refrigerator"
+  ],
+  "evidence": "one fridge"
+ },
+ {
+  "id": "w08",
+  "scene": "waldo_kitchen",
+  "type": "spatial",
+  "question": "Is the toaster on the countertop?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "toaster",
+   "yellow desk"
+  ],
+  "evidence": "toaster sits on the yellow counter (frame 53; GT 'toaster' inside 'yellow desk')"
+ },
+ {
+  "id": "w09",
+  "scene": "waldo_kitchen",
+  "type": "spatial",
+  "question": "As seen in the reference photo (frame_00001), is the refrigerator to the right of the sink?",
+  "answer_kind": "yesno",
+  "expected": "yes",
+  "must_mention": [],
+  "cite_categories": [
+   "refrigerator",
+   "sink"
+  ],
+  "evidence": "frame_00001: sink at bottom left, fridge at right (viewed)"
+ },
+ {
+  "id": "w10",
+  "scene": "waldo_kitchen",
+  "type": "multihop",
+  "question": "What is the red cup sitting on?",
+  "answer_kind": "open",
+  "expected": null,
+  "must_mention": [
+   [
+    "plate"
+   ]
+  ],
+  "cite_categories": [
+   "red cup",
+   "plate"
+  ],
+  "evidence": "red cup stands on a white plate in the sink (frame 154, GT 'red cup' over 'plate')"
+ }
+]

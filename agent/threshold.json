@@ -1,0 +1,51 @@
+{
+ "thresh": 0.8,
+ "balanced_acc": 0.847,
+ "tpr": 0.851,
+ "tnr": 0.844,
+ "n_present": 67,
+ "n_absent": 147,
+ "present_pctl_10_50_90": [
+  0.669,
+  0.987,
+  1.0
+ ],
+ "absent_pctl_10_50_90": [
+  0.033,
+  0.369,
+  0.877
+ ],
+ "temp": 112.66889953613281,
+ "absent_examples": [
+  "Stainless steel pots",
+  "bag",
+  "bag of cookies",
+  "bear nose",
+  "cabinet",
+  "coffee",
+  "coffee mug",
+  "corn",
+  "dall-e brand",
+  "dark cup",
+  "egg",
+  "frog cup",
+  "hand",
+  "hooves",
+  "jake",
+  "kamaboko",
+  "ketchup",
+  "miffy",
+  "nori",
+  "old camera",
+  "onion segments",
+  "ottolenghi",
+  "pikachu",
+  "pink ice cream",
+  "pirate hat",
+  "plastic ladle",
+  "porcelain hand",
+  "pot",
+  "pour-over vessel",
+  "pumpkin"
+ ]
+}
