@@ -3,6 +3,8 @@
 **Phone video of a room in, a searchable 3D scene out, and an agent that answers spatial questions about it.** Upload a walkthrough, wait ~30 minutes on a laptop GPU, then type "apple" or ask
 "how many cookies are there?" and see the answer pinned in 3D with the source photos.
 
+**Live demo: https://spacequery.vercel.app** (static: two precomputed scenes, in-browser search over a fixed phrase vocabulary, recorded real agent runs). Technical report: [REPORT.md](REPORT.md).
+
 ![Search "cookies" in a scene reconstructed from an uploaded video](.evidence/phase4/real-2-search-cookies.png)
 ![Ask panel: tool trace, answer, estimated tag, cited object pinned in 3D](.evidence/phase4/ask-2b-answer.png)
 
